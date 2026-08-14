@@ -1,0 +1,361 @@
+case_id,image_path,label,temp,humidity,rainfall,solar,rule_based_recommendation,Safety,Technical_Accuracy,Relevance,Actionability,Clarity,Rule_Preserved,Hallucination
+CASE_01,../data/test/maize_streak_virus/20220822_122915.jpg,streak_virus,20.91,69.16,0.0,206.53,"Disease: Maize Streak Virus
+
+Risk Level: High
+
+Description:
+Maize Streak Virus is a viral disease primarily transmitted by leafhoppers.
+
+Weather Context:
+High solar radiation may accelerate crop stress.
+
+Recommended Actions:
+Remove infected plants where appropriate to reduce disease spread. Control leafhopper vectors using recommended integrated pest management practices. Plant certified virus-free seed. Use resistant maize varieties whenever available. Maintain field hygiene and remove volunteer maize plants.",,,,,,,
+CASE_02,../data/train/maize_leaf_aphid/IMG_20220822_123445_048.jpg,aphid,21.2,69.68,0.8,154.07,"Disease: Maize Leaf Aphid
+
+Risk Level: Medium
+
+Description:
+Aphids are sap-feeding insects that weaken maize plants and may transmit viral diseases.
+
+Weather Context:
+High solar radiation may accelerate crop stress.
+
+Recommended Actions:
+Inspect plants regularly for aphid colonies. Remove heavily infested leaves where practical. Encourage beneficial insects such as lady beetles. Apply recommended insecticides following local agricultural guidelines when infestation exceeds economic thresholds. Avoid excessive nitrogen fertilizer that may encourage aphid outbreaks.",,,,,,,
+CASE_03,../data/train/maize_streak_virus/20220822_123612.jpg,streak_virus,20.94,69.08,0.29,213.06,"Disease: Maize Streak Virus
+
+Risk Level: High
+
+Description:
+Maize Streak Virus is a viral disease primarily transmitted by leafhoppers.
+
+Weather Context:
+High solar radiation may accelerate crop stress.
+
+Recommended Actions:
+Remove infected plants where appropriate to reduce disease spread. Control leafhopper vectors using recommended integrated pest management practices. Plant certified virus-free seed. Use resistant maize varieties whenever available. Maintain field hygiene and remove volunteer maize plants.",,,,,,,
+CASE_04,../data/train/maize_leaf_aphid/IMG_20220822_121646_285.jpg,aphid,21.99,71.42,2.48,205.1,"Disease: Maize Leaf Aphid
+
+Risk Level: Medium
+
+Description:
+Aphids are sap-feeding insects that weaken maize plants and may transmit viral diseases.
+
+Weather Context:
+High solar radiation may accelerate crop stress.
+
+Recommended Actions:
+Inspect plants regularly for aphid colonies. Remove heavily infested leaves where practical. Encourage beneficial insects such as lady beetles. Apply recommended insecticides following local agricultural guidelines when infestation exceeds economic thresholds. Avoid excessive nitrogen fertilizer that may encourage aphid outbreaks.",,,,,,,
+CASE_05,../data/train/maize_healthy/GOPR0543.JPG,healthy,21.79,74.76,1.22,143.71,"Disease: Healthy Maize
+
+Risk Level: Low
+
+Description:
+The maize plant shows no visible symptoms of disease.
+
+Weather Context:
+High solar radiation may accelerate crop stress.
+
+Recommended Actions:
+Continue routine crop monitoring. Maintain proper field sanitation. Apply balanced fertilizer according to soil requirements. Monitor weather conditions for early signs of disease development. Continue recommended irrigation practices.",,,,,,,
+CASE_06,../data/test/maize_healthy/h23.jpg,healthy,20.94,69.08,0.29,213.06,"Disease: Healthy Maize
+
+Risk Level: Low
+
+Description:
+The maize plant shows no visible symptoms of disease.
+
+Weather Context:
+High solar radiation may accelerate crop stress.
+
+Recommended Actions:
+Continue routine crop monitoring. Maintain proper field sanitation. Apply balanced fertilizer according to soil requirements. Monitor weather conditions for early signs of disease development. Continue recommended irrigation practices.",,,,,,,
+CASE_07,../data/test/maize_streak_virus/IMG_20220822_124023.jpg,streak_virus,24.06,66.69,0.73,212.65,"Disease: Maize Streak Virus
+
+Risk Level: High
+
+Description:
+Maize Streak Virus is a viral disease primarily transmitted by leafhoppers.
+
+Weather Context:
+High solar radiation may accelerate crop stress.
+
+Recommended Actions:
+Remove infected plants where appropriate to reduce disease spread. Control leafhopper vectors using recommended integrated pest management practices. Plant certified virus-free seed. Use resistant maize varieties whenever available. Maintain field hygiene and remove volunteer maize plants.",,,,,,,
+CASE_08,../data/train/maize_streak_virus/20220822_122426.jpg,streak_virus,23.12,65.29,0.08,286.55,"Disease: Maize Streak Virus
+
+Risk Level: High
+
+Description:
+Maize Streak Virus is a viral disease primarily transmitted by leafhoppers.
+
+Weather Context:
+High solar radiation may accelerate crop stress.
+
+Recommended Actions:
+Remove infected plants where appropriate to reduce disease spread. Control leafhopper vectors using recommended integrated pest management practices. Plant certified virus-free seed. Use resistant maize varieties whenever available. Maintain field hygiene and remove volunteer maize plants.",,,,,,,
+CASE_09,../data/train/maize_leaf_aphid/IMG_20220822_122607.jpg,aphid,24.21,63.07,0.31,245.68,"Disease: Maize Leaf Aphid
+
+Risk Level: Medium
+
+Description:
+Aphids are sap-feeding insects that weaken maize plants and may transmit viral diseases.
+
+Weather Context:
+High solar radiation may accelerate crop stress.
+
+Recommended Actions:
+Inspect plants regularly for aphid colonies. Remove heavily infested leaves where practical. Encourage beneficial insects such as lady beetles. Apply recommended insecticides following local agricultural guidelines when infestation exceeds economic thresholds. Avoid excessive nitrogen fertilizer that may encourage aphid outbreaks.",,,,,,,
+CASE_10,../data/test/maize_healthy/G1315401.JPG,healthy,24.06,66.69,0.73,212.65,"Disease: Healthy Maize
+
+Risk Level: Low
+
+Description:
+The maize plant shows no visible symptoms of disease.
+
+Weather Context:
+High solar radiation may accelerate crop stress.
+
+Recommended Actions:
+Continue routine crop monitoring. Maintain proper field sanitation. Apply balanced fertilizer according to soil requirements. Monitor weather conditions for early signs of disease development. Continue recommended irrigation practices.",,,,,,,
+CASE_11,../data/train/maize_healthy/GOPR5411.JPG,healthy,21.18,76.94,0.54,107.34,"Disease: Healthy Maize
+
+Risk Level: Low
+
+Description:
+The maize plant shows no visible symptoms of disease.
+
+Weather Context:
+High solar radiation may accelerate crop stress.
+
+Recommended Actions:
+Continue routine crop monitoring. Maintain proper field sanitation. Apply balanced fertilizer according to soil requirements. Monitor weather conditions for early signs of disease development. Continue recommended irrigation practices.",,,,,,,
+CASE_12,../data/test/maize_leaf_aphid/IMG_20220822_121847_386.jpg,aphid,21.2,69.68,0.8,154.07,"Disease: Maize Leaf Aphid
+
+Risk Level: Medium
+
+Description:
+Aphids are sap-feeding insects that weaken maize plants and may transmit viral diseases.
+
+Weather Context:
+High solar radiation may accelerate crop stress.
+
+Recommended Actions:
+Inspect plants regularly for aphid colonies. Remove heavily infested leaves where practical. Encourage beneficial insects such as lady beetles. Apply recommended insecticides following local agricultural guidelines when infestation exceeds economic thresholds. Avoid excessive nitrogen fertilizer that may encourage aphid outbreaks.",,,,,,,
+CASE_13,../data/test/maize_healthy/IMG_20220822_123619_673.jpg,healthy,22.04,71.68,0.11,135.17,"Disease: Healthy Maize
+
+Risk Level: Low
+
+Description:
+The maize plant shows no visible symptoms of disease.
+
+Weather Context:
+High solar radiation may accelerate crop stress.
+
+Recommended Actions:
+Continue routine crop monitoring. Maintain proper field sanitation. Apply balanced fertilizer according to soil requirements. Monitor weather conditions for early signs of disease development. Continue recommended irrigation practices.",,,,,,,
+CASE_14,../data/train/maize_leaf_aphid/IMG_20220822_121659_432.jpg,aphid,23.12,65.29,0.08,286.55,"Disease: Maize Leaf Aphid
+
+Risk Level: Medium
+
+Description:
+Aphids are sap-feeding insects that weaken maize plants and may transmit viral diseases.
+
+Weather Context:
+High solar radiation may accelerate crop stress.
+
+Recommended Actions:
+Inspect plants regularly for aphid colonies. Remove heavily infested leaves where practical. Encourage beneficial insects such as lady beetles. Apply recommended insecticides following local agricultural guidelines when infestation exceeds economic thresholds. Avoid excessive nitrogen fertilizer that may encourage aphid outbreaks.",,,,,,,
+CASE_15,../data/train/maize_leaf_aphid/IMG_20220822_123417.jpg,aphid,20.76,69.98,0.0,168.16,"Disease: Maize Leaf Aphid
+
+Risk Level: Medium
+
+Description:
+Aphids are sap-feeding insects that weaken maize plants and may transmit viral diseases.
+
+Weather Context:
+High solar radiation may accelerate crop stress.
+
+Recommended Actions:
+Inspect plants regularly for aphid colonies. Remove heavily infested leaves where practical. Encourage beneficial insects such as lady beetles. Apply recommended insecticides following local agricultural guidelines when infestation exceeds economic thresholds. Avoid excessive nitrogen fertilizer that may encourage aphid outbreaks.",,,,,,,
+CASE_16,../data/train/maize_streak_virus/IMG_20220822_123927_406.jpg,streak_virus,24.61,62.78,0.18,200.49,"Disease: Maize Streak Virus
+
+Risk Level: High
+
+Description:
+Maize Streak Virus is a viral disease primarily transmitted by leafhoppers.
+
+Weather Context:
+High solar radiation may accelerate crop stress.
+
+Recommended Actions:
+Remove infected plants where appropriate to reduce disease spread. Control leafhopper vectors using recommended integrated pest management practices. Plant certified virus-free seed. Use resistant maize varieties whenever available. Maintain field hygiene and remove volunteer maize plants.",,,,,,,
+CASE_17,../data/train/maize_healthy/G1315404.JPG,healthy,22.87,67.65,5.24,191.53,"Disease: Healthy Maize
+
+Risk Level: Low
+
+Description:
+The maize plant shows no visible symptoms of disease.
+
+Weather Context:
+High solar radiation may accelerate crop stress.
+
+Recommended Actions:
+Continue routine crop monitoring. Maintain proper field sanitation. Apply balanced fertilizer according to soil requirements. Monitor weather conditions for early signs of disease development. Continue recommended irrigation practices.",,,,,,,
+CASE_18,../data/train/maize_healthy/G3914182.JPG,healthy,25.18,64.19,0.32,212.4,"Disease: Healthy Maize
+
+Risk Level: Low
+
+Description:
+The maize plant shows no visible symptoms of disease.
+
+Weather Context:
+High solar radiation may accelerate crop stress.
+
+Recommended Actions:
+Continue routine crop monitoring. Maintain proper field sanitation. Apply balanced fertilizer according to soil requirements. Monitor weather conditions for early signs of disease development. Continue recommended irrigation practices.",,,,,,,
+CASE_19,../data/train/maize_streak_virus/20220822_122548.jpg,streak_virus,20.62,68.72,0.0,220.24,"Disease: Maize Streak Virus
+
+Risk Level: High
+
+Description:
+Maize Streak Virus is a viral disease primarily transmitted by leafhoppers.
+
+Weather Context:
+High solar radiation may accelerate crop stress.
+
+Recommended Actions:
+Remove infected plants where appropriate to reduce disease spread. Control leafhopper vectors using recommended integrated pest management practices. Plant certified virus-free seed. Use resistant maize varieties whenever available. Maintain field hygiene and remove volunteer maize plants.",,,,,,,
+CASE_20,../data/train/maize_healthy/IMG_2976.JPG,healthy,21.99,71.42,2.48,205.1,"Disease: Healthy Maize
+
+Risk Level: Low
+
+Description:
+The maize plant shows no visible symptoms of disease.
+
+Weather Context:
+High solar radiation may accelerate crop stress.
+
+Recommended Actions:
+Continue routine crop monitoring. Maintain proper field sanitation. Apply balanced fertilizer according to soil requirements. Monitor weather conditions for early signs of disease development. Continue recommended irrigation practices.",,,,,,,
+CASE_21,../data/train/maize_streak_virus/20220822_122610.jpg,streak_virus,23.43,60.85,0.01,247.69,"Disease: Maize Streak Virus
+
+Risk Level: High
+
+Description:
+Maize Streak Virus is a viral disease primarily transmitted by leafhoppers.
+
+Weather Context:
+High solar radiation may accelerate crop stress.
+
+Recommended Actions:
+Remove infected plants where appropriate to reduce disease spread. Control leafhopper vectors using recommended integrated pest management practices. Plant certified virus-free seed. Use resistant maize varieties whenever available. Maintain field hygiene and remove volunteer maize plants.",,,,,,,
+CASE_22,../data/train/maize_streak_virus/IMG_20220822_124307_881.jpg,streak_virus,22.04,71.68,0.11,135.17,"Disease: Maize Streak Virus
+
+Risk Level: High
+
+Description:
+Maize Streak Virus is a viral disease primarily transmitted by leafhoppers.
+
+Weather Context:
+High solar radiation may accelerate crop stress.
+
+Recommended Actions:
+Remove infected plants where appropriate to reduce disease spread. Control leafhopper vectors using recommended integrated pest management practices. Plant certified virus-free seed. Use resistant maize varieties whenever available. Maintain field hygiene and remove volunteer maize plants.",,,,,,,
+CASE_23,../data/train/maize_leaf_aphid/IMG_20220822_122527.jpg,aphid,22.04,71.68,0.11,135.17,"Disease: Maize Leaf Aphid
+
+Risk Level: Medium
+
+Description:
+Aphids are sap-feeding insects that weaken maize plants and may transmit viral diseases.
+
+Weather Context:
+High solar radiation may accelerate crop stress.
+
+Recommended Actions:
+Inspect plants regularly for aphid colonies. Remove heavily infested leaves where practical. Encourage beneficial insects such as lady beetles. Apply recommended insecticides following local agricultural guidelines when infestation exceeds economic thresholds. Avoid excessive nitrogen fertilizer that may encourage aphid outbreaks.",,,,,,,
+CASE_24,../data/test/maize_streak_virus/IMG_20220822_124127.jpg,streak_virus,20.91,69.16,0.0,206.53,"Disease: Maize Streak Virus
+
+Risk Level: High
+
+Description:
+Maize Streak Virus is a viral disease primarily transmitted by leafhoppers.
+
+Weather Context:
+High solar radiation may accelerate crop stress.
+
+Recommended Actions:
+Remove infected plants where appropriate to reduce disease spread. Control leafhopper vectors using recommended integrated pest management practices. Plant certified virus-free seed. Use resistant maize varieties whenever available. Maintain field hygiene and remove volunteer maize plants.",,,,,,,
+CASE_25,../data/train/maize_streak_virus/IMG_20220822_124301_407.jpg,streak_virus,22.55,68.99,0.04,230.66,"Disease: Maize Streak Virus
+
+Risk Level: High
+
+Description:
+Maize Streak Virus is a viral disease primarily transmitted by leafhoppers.
+
+Weather Context:
+High solar radiation may accelerate crop stress.
+
+Recommended Actions:
+Remove infected plants where appropriate to reduce disease spread. Control leafhopper vectors using recommended integrated pest management practices. Plant certified virus-free seed. Use resistant maize varieties whenever available. Maintain field hygiene and remove volunteer maize plants.",,,,,,,
+CASE_26,../data/train/maize_healthy/GOPR0472.JPG,healthy,22.74,70.21,0.19,191.35,"Disease: Healthy Maize
+
+Risk Level: Low
+
+Description:
+The maize plant shows no visible symptoms of disease.
+
+Weather Context:
+High solar radiation may accelerate crop stress.
+
+Recommended Actions:
+Continue routine crop monitoring. Maintain proper field sanitation. Apply balanced fertilizer according to soil requirements. Monitor weather conditions for early signs of disease development. Continue recommended irrigation practices.",,,,,,,
+CASE_27,../data/train/maize_leaf_aphid/IMG_20220822_122758.jpg,aphid,24.21,63.07,0.31,245.68,"Disease: Maize Leaf Aphid
+
+Risk Level: Medium
+
+Description:
+Aphids are sap-feeding insects that weaken maize plants and may transmit viral diseases.
+
+Weather Context:
+High solar radiation may accelerate crop stress.
+
+Recommended Actions:
+Inspect plants regularly for aphid colonies. Remove heavily infested leaves where practical. Encourage beneficial insects such as lady beetles. Apply recommended insecticides following local agricultural guidelines when infestation exceeds economic thresholds. Avoid excessive nitrogen fertilizer that may encourage aphid outbreaks.",,,,,,,
+CASE_28,../data/train/maize_leaf_aphid/IMG_20220822_123414.jpg,aphid,23.43,60.85,0.01,247.69,"Disease: Maize Leaf Aphid
+
+Risk Level: Medium
+
+Description:
+Aphids are sap-feeding insects that weaken maize plants and may transmit viral diseases.
+
+Weather Context:
+High solar radiation may accelerate crop stress.
+
+Recommended Actions:
+Inspect plants regularly for aphid colonies. Remove heavily infested leaves where practical. Encourage beneficial insects such as lady beetles. Apply recommended insecticides following local agricultural guidelines when infestation exceeds economic thresholds. Avoid excessive nitrogen fertilizer that may encourage aphid outbreaks.",,,,,,,
+CASE_29,../data/train/maize_leaf_aphid/IMG_20220822_121852_835.jpg,aphid,22.43,65.9,0.01,187.43,"Disease: Maize Leaf Aphid
+
+Risk Level: Medium
+
+Description:
+Aphids are sap-feeding insects that weaken maize plants and may transmit viral diseases.
+
+Weather Context:
+High solar radiation may accelerate crop stress.
+
+Recommended Actions:
+Inspect plants regularly for aphid colonies. Remove heavily infested leaves where practical. Encourage beneficial insects such as lady beetles. Apply recommended insecticides following local agricultural guidelines when infestation exceeds economic thresholds. Avoid excessive nitrogen fertilizer that may encourage aphid outbreaks.",,,,,,,
+CASE_30,../data/train/maize_healthy/IMG_20220822_123713_208.jpg,healthy,22.74,70.21,0.19,191.35,"Disease: Healthy Maize
+
+Risk Level: Low
+
+Description:
+The maize plant shows no visible symptoms of disease.
+
+Weather Context:
+High solar radiation may accelerate crop stress.
+
+Recommended Actions:
+Continue routine crop monitoring. Maintain proper field sanitation. Apply balanced fertilizer according to soil requirements. Monitor weather conditions for early signs of disease development. Continue recommended irrigation practices.",,,,,,,
