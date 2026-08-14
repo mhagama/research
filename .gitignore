@@ -1,0 +1,26 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data
+data/
+datasets/
+
+# Models
+models/
+*.pt
+*.pth
+*.pkl
+*.joblib
+*.h5
+
+# Outputs
+outputs/
+
+# macOS
+.DS_Store

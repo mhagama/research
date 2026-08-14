@@ -1,0 +1,9 @@
+@misc{mohanty2016usingdeeplearningimagebased,
+      title={Using Deep Learning for Image-Based Plant Disease Detection}, 
+      author={Sharada Prasanna Mohanty and David Hughes and Marcel Salathe},
+      year={2016},
+      eprint={1604.03169},
+      archivePrefix={arXiv},
+      primaryClass={cs.CV},
+      url={https://arxiv.org/abs/1604.03169}, 
+}
